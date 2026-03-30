@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DemoMart</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-slate-100 text-slate-800">
+    <nav class="bg-white shadow-sm sticky top-0 z-50 border-b border-slate-200">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4"
+      >
+        <div class="shrink-0">
+          <h1 class="text-xl sm:text-2xl font-bold text-slate-900">DemoMart</h1>
+        </div>
+
+        <form
+          id="searchForm"
+          class="flex items-center gap-2 sm:gap-3 flex-1 justify-end"
+        >
+          <input
+            type="text"
+            id="inputBox"
+            placeholder="Search products..."
+            class="w-full max-w-[220px] sm:max-w-[280px] md:max-w-[320px] h-11 sm:h-12 rounded-2xl border border-slate-300 bg-slate-50 px-4 outline-none focus:border-slate-900 focus:ring-4 focus:ring-slate-200 text-sm sm:text-base"
+          />
+          <button
+            type="submit"
+            class="h-11 sm:h-12 px-4 sm:px-6 rounded-2xl bg-slate-900 text-white font-semibold hover:bg-slate-800 transition whitespace-nowrap text-sm sm:text-base"
+          >
+            Search
+          </button>
+        </form>
+      </div>
+    </nav>
+
+    <section class="max-w-7xl mx-auto px-6 py-8">
+      <div
+        id="box"
+        class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6"
+      ></div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-300 mt-10">
+      <div class="max-w-7xl mx-auto px-6 py-6 text-center text-sm">
+        DemoMart Products Footer
+      </div>
+    </footer>
+
+    <script src="cart.js"></script>
+  </body>
+</html>
